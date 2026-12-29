@@ -1,0 +1,13 @@
+Source: basalt-cursor-theme
+Section: x11
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+
+Package: basalt-cursor-theme
+Architecture: all
+Depends: ${misc:Depends}
+Description: Basalt cursor theme
+ The Basalt Linux cursor theme, in black, light and orange.
+ Based on Bibata by Abdulkaiz Khatri (GPL-3.0).

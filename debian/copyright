@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Bibata_Cursor
+Source: https://github.com/ful1e5/Bibata_Cursor
+
+Files: *
+Copyright: Abdulkaiz Khatri
+License: GPL-3.0-or-later
+Comment:
+ Basalt Linux packaging: renamed to Basalt.
