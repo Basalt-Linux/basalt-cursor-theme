@@ -1,3 +1,9 @@
+basalt-cursor-theme (1.0-2) trixie; urgency=medium
+
+  * Rename cursor themes to Basalt-Cursor so the name does not clash with the icon theme.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Wed, 30 Dec 2026 19:30:00 +0500
+
 basalt-cursor-theme (1.0-1) trixie; urgency=medium
 
   * Initial release.
