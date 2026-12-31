@@ -1,3 +1,9 @@
+basalt-cursor-theme (1.2) trixie; urgency=medium
+
+  * Make the animated cursors lighter.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Thu, 31 Dec 2026 19:00:00 +0500
+
 basalt-cursor-theme (1.1) trixie; urgency=medium
 
   * Two cursor variants, dark and orange. Theme names fixed.
