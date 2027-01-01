@@ -1,3 +1,9 @@
+basalt-cursor-theme (2.0) trixie; urgency=medium
+
+  * Two cursor colours, Basalt orange and dark.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 12:45:00 +0500
+
 basalt-cursor-theme (1.2) trixie; urgency=medium
 
   * Make the animated cursors lighter.

@@ -1,9 +1,19 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: Bibata_Cursor
-Source: https://github.com/ful1e5/Bibata_Cursor
+Upstream-Name: Oreo Cursors
+Source: https://github.com/varlesh/oreo-cursors
 
 Files: *
-Copyright: Abdulkaiz Khatri
-License: GPL-3.0-or-later
+Copyright: Varlesh and Oreo Cursors contributors
+License: GPL-2.0-or-later
 Comment:
- Basalt Linux packaging: renamed to Basalt.
+ Basalt Linux packaging: renamed to Basalt, colours Basalt orange
+ #FF5A00 and dark #222222. The design is unchanged.
+
+License: GPL-2.0-or-later
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 2 of the License, or
+ (at your option) any later version.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in "/usr/share/common-licenses/GPL-2".

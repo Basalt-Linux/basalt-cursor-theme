@@ -9,5 +9,5 @@ Package: basalt-cursor-theme
 Architecture: all
 Depends: ${misc:Depends}
 Description: Basalt cursor theme
- The Basalt Linux cursor theme, in black, light and orange.
- Based on Bibata by Abdulkaiz Khatri (GPL-3.0).
+ The Basalt Linux cursor theme in Basalt orange and dark.
+ Based on Oreo Cursors by Varlesh (GPL-2.0-or-later).
